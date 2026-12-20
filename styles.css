@@ -149,3 +149,7 @@
 .research-section .teaching-grid{grid-template-columns:1fr;margin-bottom:28px}
 .research-section .teaching-grid .experience-panel{background:#fff}
 #experience,#teaching,#research{scroll-margin-top:20px}
+
+.research-gallery .gallery-heading>div{width:100%}
+.role-line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.role-line .section-kicker{margin:0}
