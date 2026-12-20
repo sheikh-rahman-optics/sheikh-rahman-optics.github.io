@@ -143,3 +143,5 @@
 .research-section .featured .project-body{justify-content:center}
 .research-section .internship-card{margin-top:45px;padding-top:0;scroll-margin-top:24px}
 @media(max-width:690px){.research-interest-band .intro-inner{padding:24px 0 8px}.research-interest-band .intro-inner p{font-size:15px}.research-section .featured{display:flex}.research-section .featured .doctoral-micrograph .project-visual{height:190px;min-height:0}.research-section .internship-card{margin-top:34px}}
+
+.scholarship-photo-group-title{grid-column:1/-1;margin:9px 0 -5px;font:800 15px var(--head);color:var(--ink)}
