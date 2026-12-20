@@ -121,3 +121,25 @@
 .hero-photo figcaption{min-height:80px;padding:12px 13px;color:#e5f3f1;font-size:12px;line-height:1.45}
 .hero-photo a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:690px){.hero-photo-pair{grid-template-columns:1fr;margin:25px 0 35px}.hero-photo figcaption{min-height:0}}
+/* Research interest: licensed photographs beneath a dark reading layer. */
+.research-interest-band{position:relative;isolation:isolate;overflow:hidden;background:#102d3a;color:#fff;border-bottom:0}
+.interest-backdrops{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;z-index:-2}
+.interest-backdrops>div{background-repeat:no-repeat;background-size:cover;background-position:center}
+.interest-collagen{background-image:url('assets/wavy-collagen-pw31.jpg')}
+.interest-cellulose{background-image:url('assets/cellulose-nanocrystals-polarized.jpg')}
+.research-interest-band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,27,38,.94),rgba(7,27,38,.77));z-index:-1}
+.research-interest-band .intro-inner{padding:28px 0 7px}
+.research-interest-band .band-kicker{color:#92e9da}
+.research-interest-band .intro-inner p{color:#fff;font-size:17px;line-height:1.5;text-shadow:0 1px 4px #071b26}
+.interest-credit{margin:0;padding:0 0 18px;color:#cde6e5;font-size:11px;line-height:1.5}
+.interest-credit a{text-decoration:underline;text-underline-offset:2px}
+.interest-credit a:hover{color:#9ff0df}
+.research-section .project-grid{grid-template-columns:1fr}
+.research-section .featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;align-items:stretch}
+.research-section .featured .project-top{grid-column:1/-1}
+.research-section .featured .doctoral-micrograph{min-width:0;display:flex;flex-direction:column}
+.research-section .featured .doctoral-micrograph .project-visual{height:auto;min-height:260px;flex:1}
+.research-section .featured .doctoral-micrograph img{height:100%}
+.research-section .featured .project-body{justify-content:center}
+.research-section .internship-card{margin-top:45px;padding-top:0;scroll-margin-top:24px}
+@media(max-width:690px){.research-interest-band .intro-inner{padding:24px 0 8px}.research-interest-band .intro-inner p{font-size:15px}.research-section .featured{display:flex}.research-section .featured .doctoral-micrograph .project-visual{height:190px;min-height:0}.research-section .internship-card{margin-top:34px}}
