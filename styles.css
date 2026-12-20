@@ -153,3 +153,5 @@
 .research-gallery .gallery-heading>div{width:100%}
 .role-line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
 .role-line .section-kicker{margin:0}
+
+.presentations-section .section-head h2{font-size:clamp(21px,3.1vw,40px);white-space:nowrap}
