@@ -164,3 +164,7 @@
 .gallery-grid .skin-region-figure figcaption,.gallery-grid .retardance-figure figcaption{margin-top:auto}
 @media(max-width:690px){.gallery-grid .skin-image-frame{height:250px}.gallery-grid .retardance-figure .skin-image-frame svg{width:78%}}
 
+
+#experience .project-top .project-type,#experience .role-line .section-kicker,#experience #diffuser-project .gallery-heading .section-kicker{font:800 23px/1.25 var(--head);letter-spacing:-.025em;text-transform:none;color:var(--ink)}
+#experience #diffuser-project .gallery-heading .section-kicker{margin-bottom:10px}
+@media(max-width:690px){#experience .project-top .project-type,#experience .role-line .section-kicker,#experience #diffuser-project .gallery-heading .section-kicker{font-size:20px}}
