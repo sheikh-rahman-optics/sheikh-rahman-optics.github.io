@@ -163,3 +163,7 @@
 .gallery-grid .retardance-figure .skin-image-frame svg{width:75%;max-width:390px}
 .gallery-grid .skin-region-figure figcaption,.gallery-grid .retardance-figure figcaption{margin-top:auto}
 @media(max-width:690px){.gallery-grid .skin-image-frame{height:250px}.gallery-grid .retardance-figure .skin-image-frame svg{width:78%}}
+
+#mueller-gallery .gallery-intro{display:block}
+#mueller-gallery .gallery-intro p{max-width:none}
+#mueller-gallery .gallery-intro .text-link{display:inline-block;margin-top:12px}
