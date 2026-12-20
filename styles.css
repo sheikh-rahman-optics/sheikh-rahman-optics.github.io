@@ -99,9 +99,9 @@
 .membership-grid{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px;margin:0;padding:0;border-top:1px solid var(--line)}
 .membership-grid li{padding:17px 2px;border-bottom:1px solid var(--line);font-weight:600}
 @media(max-width:690px){.training-list li{display:block}.training-list span{display:block;text-align:left;margin-top:3px}.membership-grid{grid-template-columns:1fr}}
-.gallery-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:-4px 0 24px}
-.gallery-intro p{max-width:750px;margin:0;color:var(--muted)}
-.gallery-intro .text-link{white-space:nowrap}
+.gallery-intro{display:block;margin:-4px 0 24px}
+.gallery-intro p{max-width:none;margin:0;color:var(--muted)}
+.gallery-intro .text-link{display:inline-block;white-space:nowrap;margin-top:12px}
 .gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}
 .gallery-grid figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .gallery-grid .wide-figure,.gallery-grid .setup-figure,.gallery-grid .skin-figure{grid-column:1/-1}
@@ -164,6 +164,3 @@
 .gallery-grid .skin-region-figure figcaption,.gallery-grid .retardance-figure figcaption{margin-top:auto}
 @media(max-width:690px){.gallery-grid .skin-image-frame{height:250px}.gallery-grid .retardance-figure .skin-image-frame svg{width:78%}}
 
-#mueller-gallery .gallery-intro{display:block}
-#mueller-gallery .gallery-intro p{max-width:none}
-#mueller-gallery .gallery-intro .text-link{display:inline-block;margin-top:12px}
